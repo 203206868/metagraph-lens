@@ -1,0 +1,19 @@
+Metagraph Lens — netuid=99 block=4200000
+neurons=8 active=7 validators=3
+total_stake=125400.0 total_emission=540.0
+emission_gini=0.5694 top10_share=100.0%
+top miners by emission:
+  uid 3: emission=180.0 incentive=0.3 active=True
+  uid 4: emission=150.0 incentive=0.25 active=True
+  uid 5: emission=120.0 incentive=0.2 active=True
+  uid 6: emission=90.0 incentive=0.15 active=True
+  uid 0: emission=0 incentive=0.0 active=True
+  uid 1: emission=0 incentive=0.0 active=True
+  uid 2: emission=0 incentive=0.0 active=True
+  uid 7: emission=0 incentive=0.0 active=False
+anomalies (3):
+  ! uid 2: validator with stake but zero dividends
+  ! uid 5: trust 0.2 vs consensus 0.85 diverge >0.5
+  ! uid 7: inactive but holds 4.0% of stake
+weight-copy pairs cosine>=0.98 (1):
+  ! validators 0 ~ 1 cosine=1.0
